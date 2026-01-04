@@ -1,0 +1,5 @@
+{
+  "name": "Portal VIP - O Site Quebrado",
+  "description": "Um simulador de site antigo (Web 1.0/2.0) cheio de erros de configuração, PHP exposto e vulnerabilidades de design.",
+  "requestFramePermissions": []
+}
